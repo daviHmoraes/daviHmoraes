@@ -26,15 +26,15 @@ Tenho interesse em arquitetura de software, APIs e construção de aplicações 
 
 ### Linguagens
 
-<img src="icons/linguagens.svg" alt="Java, MySQL, PostgreSQL, HTML5, CSS3, JavaScript" width="270" height="40" />
+<a><img src="icons/linguagens.svg" alt="Java, MySQL, PostgreSQL, HTML5, CSS3, JavaScript" width="270" height="40" /></a>
 
 ### Infraestrutura
 
-<img src="icons/infra.svg" alt="VirtualBox, Windows, Linux" width="132" height="40" />
+<a><img src="icons/infra.svg" alt="VirtualBox, Windows, Linux" width="132" height="40" /></a>
 
 ### Ambientes & Ferramentas
 
-<img src="icons/ferramentas.svg" alt="Git, GitHub, IntelliJ IDEA, VS Code, Notion, Spring, Spring Boot, Maven, Flyway, API" width="454" height="40" />
+<a><img src="icons/ferramentas.svg" alt="Git, GitHub, IntelliJ IDEA, VS Code, Notion, Spring, Spring Boot, Maven, Flyway, API" width="454" height="40" /></a>
 
 ---
 
