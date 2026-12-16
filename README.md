@@ -26,15 +26,15 @@ Tenho interesse em arquitetura de software, APIs e construção de aplicações 
 
 ### Linguagens
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=java,mysql,postgresql)
+<img src="icons/linguagens.svg" alt="Java, MySQL, PostgreSQL, HTML5, CSS3, JavaScript" width="270" height="40" />
 
 ### Infraestrutura
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=virtualbox,windows,linux)
+<img src="icons/infra.svg" alt="VirtualBox, Windows, Linux" width="132" height="40" />
 
 ### Ambientes & Ferramentas
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=git,github,idea,vscode,notion,spring,api)
+<img src="icons/ferramentas.svg" alt="Git, GitHub, IntelliJ IDEA, VS Code, Notion, Spring, Spring Boot, Maven, Flyway, API" width="454" height="40" />
 
 ---
 
@@ -42,15 +42,15 @@ Tenho interesse em arquitetura de software, APIs e construção de aplicações 
 
 <p align="center">
   <a href="mailto:heinzen08moraes@gmail.com">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=gmail" />
+    <img src="icons/gmail.svg" alt="Gmail" width="40" height="40" />
   </a>
 
   <a href="https://www.linkedin.com/in/davi-heinzen-de-moraes-8b795240b">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin" />
+    <img src="icons/linkedin.svg" alt="LinkedIn" width="40" height="40" />
   </a>
 
   <a href="https://www.instagram.com/heinzendavi">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=instagram" />
+    <img src="icons/instagram.svg" alt="Instagram" width="40" height="40" />
   </a>
 </p>
 
